@@ -6,7 +6,7 @@ Options:
 'Minimum time to wait for next move, shouldn't be altered'
 
 - Click Delay
-'Adds random component to play of engine, time to randomly wait before making move (0ms - <your input>ms)'
+'Adds random component to play of engine, time to randomly wait before making move (0ms - your input ms)'
 
 - Reset
 'Reset cheat mode, search for board'
