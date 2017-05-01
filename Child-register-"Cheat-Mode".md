@@ -1,4 +1,4 @@
-To use cheat mode 2 monitors are required, place this application on the left monitor and the website/app on the right side. To enable cheat mode you need to check option "Cheat Mode" in the parent register "Engine".
+To use cheat mode 2 monitors are required, place this application on the left monitor and the website/app on the right monitor. To enable cheat mode you need to check option "Cheat Mode" in the parent register "Engine".
 
 Options:
 
